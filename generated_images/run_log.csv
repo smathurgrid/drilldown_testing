@@ -1,0 +1,11 @@
+id,subject,status,file,size_kb,time_s
+1,Water Cycle,success,generated_images/01_water_cycle_20260516_161423.png,1529.6,60.7
+2,Photosynthesis,success,generated_images/02_photosynthesis_20260516_161506.png,1444.8,40.9
+3,Solar System,success,generated_images/03_solar_system_20260516_161544.png,1826.8,36.3
+4,Human Digestive System,success,generated_images/04_human_digestive_system_20260516_161623.png,1386.8,36.4
+5,Plant Cell Structure,success,generated_images/05_plant_cell_structure_20260516_161701.png,861.0,36.1
+6,Food Chain Ecosystem,success,generated_images/06_food_chain_ecosystem_20260516_161741.png,1891.5,38.0
+7,Volcano and Earth Layers,success,generated_images/07_volcano_and_earth_layers_20260516_161819.png,1454.1,35.9
+8,Human Skeleton,success,generated_images/08_human_skeleton_20260516_161859.png,1357.8,38.4
+9,Butterfly Life Cycle,success,generated_images/09_butterfly_life_cycle_20260516_161935.png,1436.7,33.9
+10,Electromagnetic Spectrum,success,generated_images/10_electromagnetic_spectrum_20260516_162012.png,987.9,34.6
